@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Juego de la Vida</title>
+
+    <!-- favicon -->
+    <link rel="icon" href="assets/icono_celula.jpg" type="image/png">
+
+    <!-- iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- estilos -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Juego de la Vida 🧬</h1>
+
+<div id="controls">
+
+    <button onclick="toggle()">
+        <i class="fas fa-play"></i>
+    </button>
+
+    <button onclick="reset()">
+        <i class="fas fa-rotate"></i>
+    </button>
+
+    <button onclick="randomGrid()">
+        <i class="fas fa-dice"></i>
+    </button>
+
+    <button onclick="cambiarVelocidad()">
+        <i class="fas fa-bolt"></i>
+    </button>
+
+</div>
+
+<div id="grid"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
